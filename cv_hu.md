@@ -80,6 +80,7 @@ Saját használatra fejlesztett, álláskeresési folyamatok nyilvántartását 
 ## Technikai készségek
 
 **Fejlesztés**
+
 - C#, .NET, .NET Core, .NET 10
 - WPF, Avalonia UI
 - Visual Studio, MVVM
@@ -87,12 +88,14 @@ Saját használatra fejlesztett, álláskeresési folyamatok nyilvántartását 
 - PowerShell
 
 **Developer Tools és verziókezelés**
+
 - Visual Studio- és Azure DevOps-bővítmények
 - Azure DevOps
 - Git, GitHub, Perforce
 - Pull request alapú fejlesztési folyamatok
 
 **CI/CD, automatizáció és infrastruktúra**
+
 - GitHub Actions
 - CI/CD pipeline-ok
 - Docker
@@ -100,16 +103,19 @@ Saját használatra fejlesztett, álláskeresési folyamatok nyilvántartását 
 - Windows Server, Linux
 
 **Adatbázisok**
+
 - MySQL / MariaDB
 - Microsoft SQL
 - SQLite
 
 **AI-asszisztált fejlesztés és kódelemzés**
+
 - GitHub Copilot
 - LM Studio
 - Lokálisan futtatott nyelvi modellek alkalmazása legacy kódelemzéshez
 
 **Egyéb**
+
 - Jira
 - Agilis fejlesztési módszertanok
 

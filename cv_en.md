@@ -82,6 +82,7 @@ Designed and developed a personal desktop application for managing and tracking 
 ## Technical Skills
 
 **Software Development**
+
 - C#, .NET, .NET Core, .NET 10
 - WPF, Avalonia UI
 - Visual Studio
@@ -89,12 +90,14 @@ Designed and developed a personal desktop application for managing and tracking 
 - PowerShell
 
 **Developer Tools & Version Control**
+
 - Visual Studio and Azure DevOps extensions
 - Azure DevOps
 - Git, GitHub, Perforce
 - Pull request-based development workflows
 
 **CI/CD, Automation & Infrastructure**
+
 - GitHub Actions
 - CI/CD pipeline development and maintenance
 - Docker
@@ -102,16 +105,19 @@ Designed and developed a personal desktop application for managing and tracking 
 - Windows Server, Linux
 
 **Databases**
+
 - MySQL / MariaDB
 - Microsoft SQL Server
 - SQLite
 
 **AI-Assisted Development & Code Analysis**
+
 - GitHub Copilot
 - LM Studio
 - Locally hosted language models for legacy code analysis
 
 **Other Tools**
+
 - Jira
 - Agile software development
 
