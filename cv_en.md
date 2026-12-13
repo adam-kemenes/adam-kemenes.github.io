@@ -10,120 +10,130 @@
 
 ---
 
-## Professional Profile
+## Professional Summary
 
-Software developer with several years of professional experience, primarily working with **C#/.NET**. My previous work includes developing Visual Studio and Azure DevOps extensions, Windows-based applications, as well as development tooling and CI/CD solutions.
+Software engineer with over 9 years of professional software development experience, primarily focused on C#/.NET and developer tooling. Experienced in developing Visual Studio and Azure DevOps extensions, Windows applications, and tools that support software development workflows.
 
-Later, I gained experience developing Python- and Perl-based backend systems in Linux environments, as well as working with CI/CD automation, Docker, and AWS ECS.
+Additional experience includes developing Python- and Perl-based backend services in Linux environments, implementing CI/CD automation, containerizing applications with Docker, and working with AWS ECS and GitHub Actions.
 
-I currently work in a system administration role, but I am looking to return to a **software development position, primarily in the C#/.NET ecosystem**.
+Experienced in using locally hosted language models to support legacy code analysis in a security-sensitive environment, as well as AI-assisted development workflows using GitHub Copilot and pull request-based code reviews.
+
+Interested in Developer Tools, Developer Productivity, Build & Release, CI/CD, and C#/.NET engineering roles.
 
 ---
 
 ## Professional Experience
 
-### Környezetprofil Környezetvédelmi és Ingatlanfejlesztő Kft. – System Administrator
-
-**April 2024 – | Budapest, Hungary**
-
-* Maintenance of a company email system based on Windows Server and Microsoft Exchange
-
-### Sophos Hungary Kft. – Software Developer
+### Sophos Hungary Kft. — Software Developer
 
 **July 2022 – April 2024 | Budapest, Hungary**
 
-* Development of Python- and Perl-based microservices in a Linux environment
-* Development and maintenance of backend anti-spam systems with MySQL integration
-* Containerization and cloud migration of on-premises applications using Docker and AWS ECS
-* Development and maintenance of CI/CD pipelines using GitHub Actions
-* Migration of version control from Perforce to GitHub
-* Agile development in an international team using Jira
+- Developed and maintained Python- and Perl-based microservices in a Linux environment.
+- Developed and maintained backend anti-spam systems with MySQL integration.
+- Containerized on-premises applications and supported their migration to AWS ECS using Docker.
+- Developed and maintained CI/CD pipelines using GitHub Actions.
+- Contributed to the migration of version control from Perforce to GitHub.
+- Used locally hosted language models through LM Studio to support legacy code analysis and code comprehension while respecting source code confidentiality requirements.
+- Collaborated with an international agile development team using Jira.
 
-### evosoft Hungary Kft. – Software Developer
+### evosoft Hungary Kft. — Software Developer
 
 **April 2014 – July 2022 | Budapest, Hungary**
 
-* Development of Visual Studio and Azure DevOps plugins and extensions using C#/.NET
-* Support for developers of medical device control software using C#/.NET and .NET Core
-* Development and maintenance of CI/CD pipelines using Windows Server and PowerShell
-* Development of web-based frontends using Angular
-* Development of WPF-based graphical applications and console applications
-* Version control using Git and Azure DevOps
+- Developed Visual Studio and Azure DevOps extensions using C#/.NET.
+- Built and maintained developer tools and extensions supporting software development workflows.
+- Provided technical support to developers working on medical device control software.
+- Developed WPF-based graphical applications and console applications using C#/.NET and .NET Core.
+- Created and maintained CI/CD pipelines using Windows Server and PowerShell.
+- Developed web-based frontends using Angular.
+- Worked with Git and Azure DevOps for version control and development collaboration.
 
-### Titán Soft Bt. – Intern
+### Környezetprofil Környezetvédelmi és Ingatlanfejlesztő Kft. — IT Support
+
+**April 2024 – [End date] | Budapest, Hungary**
+
+- Provided IT support for the company's day-to-day operations.
+- Assisted with the maintenance of a company email system based on Windows Server and Microsoft Exchange.
+
+### Titán Soft Bt. — Intern
 
 **September 2012 – March 2013 | Budapest, Hungary**
 
-* Development and maintenance of a company website using TikiWiki CMS Groupware
+- Developed and maintained a company website using TikiWiki CMS Groupware.
 
 ---
 
-## Education
+## Selected Personal Project
 
-**BSc in Information Technology Engineering**
-Óbuda University, John von Neumann Faculty of Informatics
-2007–2014 | Budapest, Hungary
+### Job Tracker — Cross-platform Desktop Application
+
+**C# · .NET 10 · Avalonia UI · SQLite · GitHub Copilot**
+
+Designed and developed a personal desktop application for managing and tracking job applications.
+
+- Built a cross-platform desktop application using .NET 10 and Avalonia UI.
+- Implemented local data persistence using SQLite.
+- Used GitHub Copilot as an AI coding assistant throughout the development process.
+- Organized development into feature-specific Git branches and pull requests.
+- Reviewed, tested, and refined AI-generated code, providing corrective feedback where necessary.
 
 ---
 
 ## Technical Skills
 
-### Primary Development Experience
+**Software Development**
+- C#, .NET, .NET Core, .NET 10
+- WPF, Avalonia UI
+- Visual Studio
+- Python, Perl, Angular
+- PowerShell
 
-* **C# / .NET / .NET Core**
-* **Visual Studio**
-* **Azure DevOps**
-* **WPF**
-* **Windows applications**
+**Developer Tools & Version Control**
+- Visual Studio and Azure DevOps extensions
+- Azure DevOps
+- Git, GitHub, Perforce
+- Pull request-based development workflows
 
-### Additional Development Experience
+**CI/CD, Automation & Infrastructure**
+- GitHub Actions
+- CI/CD pipeline development and maintenance
+- Docker
+- AWS ECS
+- Windows Server, Linux
 
-* Python
-* Perl
-* Angular
-* PowerShell
-* SQL
+**Databases**
+- MySQL / MariaDB
+- Microsoft SQL Server
+- SQLite
 
-### DevOps / CI/CD / Cloud
+**AI-Assisted Development & Code Analysis**
+- GitHub Copilot
+- LM Studio
+- Locally hosted language models for legacy code analysis
 
-* GitHub Actions
-* Azure DevOps
-* Docker
-* AWS ECS
-* Windows Server
-* Linux
+**Other Tools**
+- Jira
+- Agile software development
 
-### Databases
+---
 
-* MySQL / MariaDB
-* Microsoft SQL
+## Education
 
-### Version Control
-
-* Git
-* GitHub
-* Azure DevOps
-* Perforce
-
-### Other
-
-* Jira
+**BSc in Computer Science Engineering**  
+Óbuda University, John von Neumann Faculty of Informatics  
+2007–2014 | Budapest, Hungary
 
 ---
 
 ## Languages
 
-* **Hungarian** – native
-* **English** – B2 level, used daily in an international work environment
+- Hungarian — Native
+- English — B2 (Upper-intermediate); used regularly in an international professional environment
 
 ---
 
 ## Interests
 
-**3D printing** – modelling and designing custom parts using FreeCAD and OpenSCAD
+**3D Printing and 3D Modelling** — Designing custom parts using FreeCAD and OpenSCAD.
 
----
-
-## Other
-
-* **Driving licence** – Category B
+**Driving Licence:** Category B

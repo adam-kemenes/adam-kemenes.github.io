@@ -12,118 +12,126 @@
 
 ## Szakmai profil
 
-Több éves szoftverfejlesztési tapasztalattal rendelkező mérnök informatikus, elsősorban **C#/.NET** környezetben. Korábbi munkám során Visual Studio és Azure DevOps bővítményeket, Windows alapú alkalmazásokat, valamint fejlesztést támogató és CI/CD megoldásokat készítettem.
+Több mint 9 év vállalati szoftverfejlesztési tapasztalattal rendelkező mérnök informatikus, elsősorban C#/.NET és fejlesztői eszközök területén. Korábbi munkáim során Visual Studio- és Azure DevOps-bővítményeket, Windows-alapú alkalmazásokat, valamint fejlesztést támogató automatizációs és CI/CD-megoldásokat készítettem.
 
-Később Python és Perl alapú backend rendszereken dolgoztam Linux környezetben, valamint CI/CD automatizációval, Dockerrel és AWS ECS-szel is szereztem tapasztalatot.
+A szoftverfejlesztés mellett Python- és Perl-alapú Linux backend rendszereken, Docker-konténerezésen, AWS ECS-en és GitHub Actions-alapú CI/CD-folyamatokon is dolgoztam. Tapasztalatot szereztem lokálisan futtatott AI-modellek alkalmazásában bizalmas legacy kódbázisok elemzésének támogatására, valamint GitHub Copilottal támogatott fejlesztési munkafolyamatokban.
 
-Jelenleg rendszergazdai munkakörben dolgozom, de hosszabb távon ismét **szoftverfejlesztői, elsősorban C#/.NET pozícióban** szeretnék elhelyezkedni.
+Elsősorban Developer Tools, Developer Productivity, Build & Release, CI/CD és C#/.NET fejlesztői pozíciók érdekelnek.
 
 ---
 
 ## Szakmai tapasztalat
 
-### Környezetprofil Környezetvédelmi és Ingatlanfejlesztő Kft. – Rendszergazda
-
-**2024. április – | Budapest**
-
-* Windows Server és Microsoft Exchange alapú céges levelezőrendszer karbantartása
-
-### Sophos Hungary Kft. – Szoftverfejlesztő
+### Sophos Hungary Kft. – Software Developer
 
 **2022. július – 2024. április | Budapest**
 
-* Python és Perl alapú mikroszolgáltatások fejlesztése Linux környezetben
-* Spamvédelmi backend rendszerek fejlesztése és karbantartása MySQL integrációval
-* Helyi alkalmazások konténerizálása és felhőbe migrálása Docker és AWS ECS használatával
-* CI/CD pipeline-ok fejlesztése és karbantartása GitHub Actions segítségével
-* Verziókövetési rendszer migrációja Perforce-ról GitHub-ra
-* Agilis fejlesztés nemzetközi csapatban, Jira használatával
+- Python- és Perl-alapú mikroszolgáltatások fejlesztése és karbantartása Linux környezetben.
+- Spamvédelmi backend rendszerek fejlesztése és karbantartása MySQL-integrációval.
+- Helyi alkalmazások konténerizálása és felhőbe migrálása Docker és AWS ECS használatával.
+- CI/CD pipeline-ok fejlesztése és karbantartása GitHub Actions segítségével.
+- Verziókövetési rendszer migrációja Perforce-ról GitHub-ra.
+- Legacy kódbázisok elemzésének és megértésének támogatása lokálisan futtatott nyelvi modellekkel, LM Studio használatával, a forráskód bizalmasságának figyelembevételével.
+- Együttműködés nemzetközi, agilis fejlesztőcsapatban, Jira használatával.
 
-### evosoft Hungary Kft. – Szoftverfejlesztő
+### evosoft Hungary Kft. – Software Developer
 
 **2014. április – 2022. július | Budapest**
 
-* Visual Studio és Azure DevOps pluginok és bővítmények fejlesztése C#/.NET környezetben
-* Orvosi műszerek vezérlőszoftver-fejlesztőinek támogatása C#/.NET és .NET Core alapokon
-* CI/CD pipeline-ok készítése és karbantartása Windows Server és PowerShell használatával
-* Angular alapú webes frontend fejlesztése
-* WPF alapú vizuális alkalmazások és konzolalkalmazások fejlesztése
-* Verziókezelés Git és Azure DevOps használatával
+- Visual Studio- és Azure DevOps-bővítmények fejlesztése C#/.NET környezetben.
+- Fejlesztői munkafolyamatokat támogató eszközök és bővítmények készítése, karbantartása.
+- Orvosi műszerek vezérlőszoftverén dolgozó fejlesztők technikai támogatása.
+- WPF-alapú grafikus alkalmazások és konzolalkalmazások fejlesztése C#/.NET és .NET Core használatával.
+- CI/CD pipeline-ok készítése és karbantartása Windows Server és PowerShell segítségével.
+- Angular-alapú webes frontend fejlesztése.
+- Verziókezelés Git és Azure DevOps használatával.
+
+### Környezetprofil Környezetvédelmi és Ingatlanfejlesztő Kft. – IT támogatás
+
+**2024. április | Budapest**
+
+- A vállalkozás informatikai működéséhez kapcsolódó kisegítő feladatok ellátása.
+- Windows Server- és Microsoft Exchange-alapú levelezőrendszer karbantartásában való közreműködés.
 
 ### Titán Soft Bt. – Gyakornok
 
 **2012. szeptember – 2013. március | Budapest**
 
-* Céges weboldal fejlesztése és karbantartása TikiWiki CMS Groupware rendszerben
+- Céges weboldal fejlesztése és karbantartása TikiWiki CMS Groupware rendszerben.
 
 ---
 
-## Oktatás
+## Kiemelt saját projekt
 
-**Mérnök informatikus (BSc)**
-Óbudai Egyetem, Neumann János Informatikai Kar
-2007–2014 | Budapest
+### Job Tracker – Cross-platform desktop alkalmazás
+
+**C# · .NET 10 · Avalonia UI · SQLite · GitHub Copilot**
+
+Saját használatra fejlesztett, álláskeresési folyamatok nyilvántartását és kezelését támogató desktop alkalmazás.
+
+- Cross-platform alkalmazás készítése .NET 10 és Avalonia UI használatával.
+- Helyi, fájlalapú SQLite-adattárolás alkalmazása.
+- AI-asszisztált fejlesztési munkafolyamat kialakítása GitHub Copilot használatával.
+- A fejlesztés funkciónként elkülönített Git brancheken történt, pull request alapú ellenőrzéssel.
+- A Copilot által készített módosítások felülvizsgálata, tesztelése és szükség szerinti javítása.
 
 ---
 
 ## Technikai készségek
 
-### Elsődleges fejlesztési tapasztalat
+**Fejlesztés**
+- C#, .NET, .NET Core, .NET 10
+- WPF, Avalonia UI
+- Visual Studio, MVVM
+- Python, Perl, Angular
+- PowerShell
 
-* **C# / .NET / .NET Core**
-* **Visual Studio**
-* **Azure DevOps**
-* **WPF**
-* **Windows alkalmazások**
+**Developer Tools és verziókezelés**
+- Visual Studio- és Azure DevOps-bővítmények
+- Azure DevOps
+- Git, GitHub, Perforce
+- Pull request alapú fejlesztési folyamatok
 
-### További fejlesztői tapasztalat
+**CI/CD, automatizáció és infrastruktúra**
+- GitHub Actions
+- CI/CD pipeline-ok
+- Docker
+- AWS ECS
+- Windows Server, Linux
 
-* Python
-* Perl
-* Angular
-* PowerShell
-* SQL
+**Adatbázisok**
+- MySQL / MariaDB
+- Microsoft SQL
+- SQLite
 
-### DevOps / CI/CD / Cloud
+**AI-asszisztált fejlesztés és kódelemzés**
+- GitHub Copilot
+- LM Studio
+- Lokálisan futtatott nyelvi modellek alkalmazása legacy kódelemzéshez
 
-* GitHub Actions
-* Azure DevOps
-* Docker
-* AWS ECS
-* Windows Server
-* Linux
+**Egyéb**
+- Jira
+- Agilis fejlesztési módszertanok
 
-### Adatbázisok
+---
 
-* MySQL / MariaDB
-* Microsoft SQL
+## Tanulmányok
 
-### Verziókezelés
-
-* Git
-* GitHub
-* Azure DevOps
-* Perforce
-
-### Egyéb
-
-* Jira
+**Mérnök informatikus BSc**  
+Óbudai Egyetem, Neumann János Informatikai Kar  
+2007–2014 | Budapest
 
 ---
 
 ## Nyelvtudás
 
-* **Magyar** – anyanyelv
-* **Angol** – B2 szint, napi használat nemzetközi munkakörnyezetben
+- Magyar – anyanyelv
+- Angol – B2, napi használat nemzetközi munkakörnyezetben
 
 ---
 
-## Hobbi
+## Egyéb érdeklődés
 
-**3D nyomtatás** – modellezés és saját alkatrészek tervezése FreeCAD és OpenSCAD használatával
+**3D nyomtatás és 3D modellezés** – saját alkatrészek tervezése FreeCAD és OpenSCAD használatával.
 
----
-
-## Egyéb
-
-* **Jogosítvány** – B kategória
+B kategóriás jogosítvány.
