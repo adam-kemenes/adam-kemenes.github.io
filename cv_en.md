@@ -50,7 +50,7 @@ Interested in Developer Tools, Developer Productivity, Build & Release, CI/CD, a
 
 ### Környezetprofil Környezetvédelmi és Ingatlanfejlesztő Kft. — IT Support
 
-**April 2024 – [End date] | Budapest, Hungary**
+**April 2024 | Budapest, Hungary**
 
 - Provided IT support for the company's day-to-day operations.
 - Assisted with the maintenance of a company email system based on Windows Server and Microsoft Exchange.
